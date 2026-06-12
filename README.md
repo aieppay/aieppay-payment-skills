@@ -102,7 +102,7 @@ anqifu-payment-skills/
 ## 技术支持
 
 - 安企付官网：[https://www.aieppay.com](https://www.aieppay.com)
-- 接口文档：[语雀文档](https://www.yuque.com/aieppay/trade/kark2u4ggdgrtx9o)
+- 接口文档：[支付接口文档](https://www.yuque.com/aieppay/trade/kark2u4ggdgrtx9o)
 
 ## License
 
